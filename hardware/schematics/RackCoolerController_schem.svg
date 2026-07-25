@@ -1,0 +1,1485 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Created with Fritzing (https://fritzing.org/) -->
+<svg xmlns="http://www.w3.org/2000/svg" baseProfile="tiny" height="4.27789in" version="1.2" viewBox="0 0 526.933 308.008" width="7.31852in" x="0in"  xmlns:svg="http://www.w3.org/2000/svg" y="0in">
+ <g id="watermark" >
+  <g >
+   <g >
+    <path d="M502.201,301.808c-0.604,0,-1.131,0.325,-1.422,0.809l-2.796,0l3.96,-4.071c0.146,-0.146,0.289,-0.322,0.428,-0.521c0.149,-0.222,0.228,-0.479,0.228,-0.768c0,-0.279,-0.097,-0.518,-0.287,-0.71c-0.19,-0.188,-0.444,-0.287,-0.754,-0.287l-4.636,0c-0.305,0,-0.555,0.06,-0.742,0.17c-0.219,0.13,-0.33,0.368,-0.33,0.707c0,0.329,0.111,0.562,0.33,0.692c0.188,0.111,0.438,0.168,0.742,0.168l3.148,0l-3.974,4.086c-0.146,0.147,-0.289,0.315,-0.425,0.504c-0.153,0.212,-0.23,0.472,-0.23,0.771c0,0.28,0.096,0.521,0.288,0.711c0.188,0.188,0.442,0.285,0.754,0.285l4.315,0c0.293,0.467,0.812,0.776,1.4,0.776c0.916,0,1.66,-0.744,1.66,-1.661C503.86,302.553,503.115,301.808,502.201,301.808zM502.201,304.071c-0.334,0,-0.604,-0.271,-0.604,-0.604c0,-0.333,0.27,-0.604,0.604,-0.604c0.332,0,0.604,0.271,0.604,0.604C502.804,303.802,502.533,304.071,502.201,304.071z" fill="#8C8C8C" />
+    <path d="M485.258,291.766c-0.914,0,-1.659,0.745,-1.659,1.66c0,0.916,0.745,1.66,1.659,1.66s1.658,-0.744,1.658,-1.66C486.918,292.511,486.174,291.766,485.258,291.766zM485.259,294.029c-0.333,0,-0.604,-0.27,-0.604,-0.603s0.271,-0.603,0.604,-0.603c0.331,0,0.604,0.27,0.604,0.603S485.59,294.029,485.259,294.029z" fill="#8C8C8C" />
+    <path d="M493.779,296.428c-0.193,-0.111,-0.439,-0.169,-0.732,-0.169l-1.465,0L491.582,293.737c0,-0.292,-0.057,-0.538,-0.166,-0.729C491.326,292.851,491.133,292.666,490.723,292.666c-0.34,0,-0.578,0.116,-0.709,0.342c-0.109,0.193,-0.167,0.438,-0.167,0.729l0,2.521l-0.481,0c-0.295,0,-0.539,0.06,-0.731,0.169c-0.228,0.129,-0.341,0.368,-0.341,0.708c0,0.412,0.185,0.603,0.341,0.692c0.192,0.111,0.438,0.168,0.731,0.168l0.481,0l0,4.362c0,0.277,0.026,0.533,0.081,0.768c0.056,0.246,0.154,0.464,0.298,0.645c0.146,0.186,0.345,0.332,0.595,0.436c0.241,0.098,0.555,0.146,0.93,0.146l0.896,0c0.292,0,0.539,-0.054,0.731,-0.166c0.154,-0.089,0.341,-0.281,0.341,-0.693c0,-0.338,-0.114,-0.578,-0.341,-0.709c-0.192,-0.109,-0.439,-0.168,-0.731,-0.168l-0.821,0c-0.138,0,-0.19,-0.019,-0.207,-0.024c-0.014,-0.034,-0.035,-0.103,-0.035,-0.231L491.584,297.996l1.465,0c0.295,0,0.541,-0.057,0.734,-0.168c0.152,-0.09,0.34,-0.28,0.34,-0.692C494.119,296.796,494.006,296.557,493.779,296.428z" fill="#8C8C8C" />
+    <path d="M485.324,296.258l-1.191,0c-0.292,0,-0.538,0.059,-0.731,0.169c-0.226,0.129,-0.341,0.368,-0.341,0.708c0,0.412,0.188,0.604,0.341,0.691c0.193,0.113,0.439,0.168,0.731,0.168l0.544,0l0,5.362c0,0.293,0.057,0.539,0.167,0.73c0.131,0.227,0.367,0.341,0.708,0.341c0.411,0,0.604,-0.187,0.692,-0.341c0.111,-0.191,0.168,-0.438,0.168,-0.73L486.412,297.346c0,-0.386,-0.084,-0.656,-0.256,-0.83C485.981,296.344,485.711,296.258,485.324,296.258z" fill="#8C8C8C" />
+    <path d="M481.489,296.428c-0.193,-0.111,-0.44,-0.169,-0.732,-0.169l-0.604,0c-0.25,0,-0.498,0.063,-0.734,0.187c-0.226,0.119,-0.433,0.271,-0.616,0.453l-0.644,0.604l0,-0.247c0,-0.291,-0.055,-0.538,-0.168,-0.729c-0.128,-0.228,-0.368,-0.34,-0.707,-0.34c-0.41,0,-0.604,0.184,-0.693,0.34c-0.11,0.191,-0.167,0.438,-0.167,0.729l0,4.801c-0.475,0.293,-0.791,0.816,-0.791,1.412c0,0.917,0.745,1.661,1.658,1.661c0.916,0,1.66,-0.744,1.66,-1.661c0,-0.596,-0.317,-1.119,-0.792,-1.412l0,-2.21l1.738,-1.564c0.1,-0.09,0.199,-0.164,0.297,-0.217c0.084,-0.045,0.174,-0.067,0.274,-0.067l0.288,0c0.292,0,0.539,-0.056,0.732,-0.169c0.155,-0.088,0.339,-0.279,0.339,-0.691C481.829,296.796,481.714,296.557,481.489,296.428zM477.29,304.071c-0.332,0,-0.603,-0.271,-0.603,-0.604c0,-0.333,0.271,-0.604,0.603,-0.604c0.333,0,0.604,0.271,0.604,0.604C477.894,303.802,477.623,304.071,477.29,304.071z" fill="#8C8C8C" />
+    <path d="M474.773,292.909c-0.193,-0.111,-0.44,-0.167,-0.731,-0.167l-0.59,0c-0.2,0,-0.389,0.004,-0.562,0.016c-0.176,0.009,-0.345,0.035,-0.506,0.07c-0.168,0.041,-0.336,0.109,-0.496,0.202c-0.158,0.093,-0.319,0.222,-0.48,0.382c-0.334,0.314,-0.554,0.656,-0.652,1.017c-0.094,0.348,-0.143,0.735,-0.143,1.151l0,0.678l-0.483,0c-0.292,0,-0.539,0.059,-0.73,0.169c-0.227,0.13,-0.342,0.369,-0.342,0.708c0,0.412,0.185,0.604,0.341,0.693c0.191,0.111,0.438,0.166,0.73,0.166l0.483,0l0,5.362c0,0.293,0.057,0.539,0.167,0.73c0.13,0.227,0.367,0.341,0.708,0.341c0.411,0,0.603,-0.187,0.692,-0.341c0.111,-0.191,0.168,-0.438,0.168,-0.73l0,-5.36l0.92,0c0.293,0,0.54,-0.057,0.732,-0.168c0.155,-0.09,0.34,-0.28,0.34,-0.692c0,-0.34,-0.114,-0.579,-0.34,-0.708c-0.189,-0.111,-0.436,-0.17,-0.729,-0.17l-0.92,0l0,-0.678c0,-0.218,0.019,-0.41,0.056,-0.571c0.032,-0.141,0.103,-0.261,0.218,-0.367l0.002,-0.004l0.002,-0.002c0.082,-0.082,0.176,-0.126,0.29,-0.136c0.15,-0.015,0.339,-0.022,0.564,-0.022l0.56,0c0.291,0,0.539,-0.058,0.731,-0.168c0.154,-0.088,0.339,-0.281,0.339,-0.693C475.113,293.278,474.998,293.039,474.773,292.909z" fill="#8C8C8C" />
+    <path d="M526.766,296.526c-0.089,-0.156,-0.282,-0.34,-0.693,-0.34c-0.339,0,-0.578,0.113,-0.707,0.34c-0.078,0.133,-0.127,0.293,-0.152,0.477l-0.021,-0.021c-0.216,-0.236,-0.466,-0.42,-0.747,-0.539c-0.277,-0.119,-0.563,-0.183,-0.849,-0.183l-0.709,0c-0.249,0,-0.466,0.015,-0.64,0.041c-0.182,0.026,-0.352,0.074,-0.51,0.14c-0.158,0.066,-0.313,0.15,-0.459,0.254c-0.139,0.097,-0.303,0.226,-0.486,0.377c-0.188,0.156,-0.342,0.302,-0.463,0.434c-0.127,0.141,-0.23,0.293,-0.306,0.455c-0.069,0.16,-0.122,0.337,-0.147,0.523c-0.026,0.178,-0.041,0.391,-0.041,0.631l0,2.386c0,0.24,0.015,0.451,0.041,0.631c0.025,0.188,0.078,0.361,0.147,0.521c0.074,0.164,0.179,0.318,0.306,0.457c0.119,0.129,0.274,0.274,0.463,0.433c0.186,0.153,0.35,0.28,0.486,0.379c0.146,0.103,0.299,0.188,0.459,0.254c0.158,0.065,0.329,0.112,0.51,0.14c0.174,0.026,0.389,0.039,0.64,0.039l0.709,0c0.298,0,0.591,-0.066,0.87,-0.199c0.244,-0.114,0.492,-0.291,0.73,-0.523l0,1.434c0,0.18,-0.025,0.334,-0.072,0.465c-0.043,0.119,-0.159,0.258,-0.344,0.406c-0.154,0.127,-0.309,0.217,-0.457,0.264c-0.15,0.049,-0.341,0.074,-0.563,0.074l-2.203,0c-0.293,0,-0.538,0.055,-0.732,0.166c-0.152,0.088,-0.34,0.282,-0.34,0.692c0,0.341,0.115,0.579,0.34,0.71c0.194,0.109,0.439,0.167,0.732,0.167l2.326,0c0.247,0,0.463,-0.015,0.638,-0.041c0.179,-0.026,0.351,-0.073,0.513,-0.14c0.153,-0.064,0.31,-0.15,0.455,-0.254c0.143,-0.101,0.305,-0.227,0.487,-0.379c0.185,-0.153,0.343,-0.299,0.463,-0.431c0.128,-0.141,0.229,-0.294,0.304,-0.456c0.071,-0.162,0.123,-0.338,0.148,-0.523c0.025,-0.182,0.041,-0.393,0.041,-0.631l0,-7.898C526.933,296.964,526.879,296.717,526.766,296.526zM525.197,300.986c0,0.188,-0.062,0.35,-0.188,0.49c-0.15,0.172,-0.394,0.403,-0.716,0.686l-0.002,0.003l-0.002,0.004c-0.139,0.13,-0.291,0.237,-0.453,0.325c-0.148,0.082,-0.325,0.121,-0.526,0.121L523.009,302.615c-0.222,0,-0.41,-0.021,-0.563,-0.072c-0.148,-0.049,-0.301,-0.137,-0.453,-0.264c-0.231,-0.186,-0.315,-0.322,-0.346,-0.404c-0.049,-0.131,-0.072,-0.285,-0.072,-0.465l0,-2.206c0,-0.18,0.023,-0.336,0.072,-0.467c0.029,-0.082,0.113,-0.217,0.346,-0.403c0.152,-0.127,0.305,-0.216,0.453,-0.265c0.153,-0.049,0.342,-0.072,0.563,-0.072l0.301,0c0.212,0,0.388,0.037,0.526,0.113c0.152,0.082,0.308,0.191,0.457,0.324c0.322,0.293,0.564,0.529,0.716,0.7c0.128,0.146,0.188,0.304,0.188,0.492L525.197,300.986z" fill="#8C8C8C" />
+    <path d="M506.787,291.766c-0.914,0,-1.66,0.745,-1.66,1.66c0,0.916,0.746,1.66,1.66,1.66s1.66,-0.744,1.66,-1.66C508.447,292.511,507.701,291.766,506.787,291.766zM506.787,294.029c-0.332,0,-0.604,-0.27,-0.604,-0.603s0.271,-0.603,0.604,-0.603s0.604,0.27,0.604,0.603C507.391,293.759,507.119,294.029,506.787,294.029z" fill="#8C8C8C" />
+    <path d="M517.473,302.034l-0.107,-3.419c-0.011,-0.178,-0.021,-0.338,-0.031,-0.489c-0.01,-0.162,-0.037,-0.322,-0.082,-0.476c-0.045,-0.158,-0.11,-0.309,-0.198,-0.453c-0.093,-0.146,-0.216,-0.289,-0.37,-0.42c-0.225,-0.192,-0.443,-0.334,-0.646,-0.416c-0.207,-0.084,-0.461,-0.127,-0.754,-0.127l-1.012,0c-0.259,0,-0.501,0.058,-0.716,0.164c-0.197,0.098,-0.39,0.203,-0.572,0.315l-0.003,0.002l-0.003,0.003l-0.837,0.555l0,-0.041c0,-0.291,-0.057,-0.539,-0.168,-0.733c-0.129,-0.226,-0.367,-0.339,-0.707,-0.339c-0.411,0,-0.604,0.185,-0.693,0.339c-0.109,0.194,-0.168,0.438,-0.168,0.733l0,6.099c0,0.295,0.059,0.539,0.168,0.734c0.09,0.153,0.282,0.338,0.693,0.338c0.34,0,0.578,-0.114,0.707,-0.338c0.111,-0.195,0.168,-0.439,0.168,-0.734L512.142,299.296l1.953,-1.215c0.04,-0.024,0.082,-0.048,0.121,-0.063c0.031,-0.016,0.07,-0.025,0.115,-0.031c0.049,-0.012,0.117,-0.016,0.195,-0.016l0.362,0c0.188,0,0.334,0.021,0.435,0.059c0.082,0.029,0.143,0.076,0.18,0.143c0.05,0.078,0.08,0.18,0.098,0.303c0.02,0.139,0.034,0.309,0.045,0.504l0.096,3.097c-0.457,0.297,-0.762,0.811,-0.762,1.394c0,0.917,0.746,1.661,1.66,1.661c0.916,0,1.66,-0.744,1.66,-1.661C518.299,302.859,517.966,302.321,517.473,302.034zM516.639,304.071c-0.334,0,-0.602,-0.271,-0.602,-0.604c0,-0.333,0.268,-0.604,0.602,-0.604c0.333,0,0.604,0.271,0.604,0.604C517.244,303.802,516.972,304.071,516.639,304.071z" fill="#8C8C8C" />
+    <path d="M506.85,296.258l-1.193,0c-0.293,0,-0.539,0.059,-0.731,0.169c-0.226,0.129,-0.341,0.368,-0.341,0.708c0,0.412,0.186,0.604,0.341,0.691c0.192,0.113,0.438,0.168,0.731,0.168l0.545,0l0,5.362c0,0.293,0.055,0.539,0.168,0.73c0.127,0.227,0.365,0.341,0.707,0.341c0.41,0,0.604,-0.187,0.691,-0.341c0.111,-0.191,0.17,-0.438,0.17,-0.73L507.938,297.346c0,-0.386,-0.085,-0.656,-0.259,-0.83C507.507,296.344,507.234,296.258,506.85,296.258z" fill="#8C8C8C" />
+   </g>
+  </g>
+ </g>
+ <g partID="64690">
+  <g transform="translate(104.784,145.4)">
+   <g transform="matrix(-1,0,0,-1,0,0)">
+    <g id="schematic">
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="14.75" x2="8.98999" y1="7.55002" y2="10.43"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="12.59" x2="14.75" y1="19.0701" y2="21.9501"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="14.75" x2="11.15" y1="21.9501" y2="21.9501"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="11.15" x2="12.59" y1="21.9501" y2="19.0701"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="11.9153" x2="8.42306" y1="20.5327" y2="18.7866"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="11.87" x2="14.03" y1="21.5901" y2="21.5901"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="14.03" x2="12.59" y1="21.5901" y2="19.7901"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="12.59" x2="11.87" y1="19.7901" y2="21.2301"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="11.87" x2="12.95" y1="21.2301" y2="21.2301"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="12.95" x2="12.59" y1="21.2301" y2="20.5101"/>
+     <rect class="other" fill="#000000" height="14.4001" stroke="none" stroke-linecap="round" stroke-width="0" width="2.16" x="6.82999" y="7.55002"/>
+     <line class="pin" connectorname="B" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="0.349999" x2="7.54999" y1="14.75" y2="14.75"/>
+     <g class="terminal" fill="none" height="0.000283466" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283465" x="0.349999" y="14.75"/>
+     <g transform="matrix(-1, 0, 0, -1, 7.90037, 25.669)">
+      <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="3.94999" y="13.7001">1</text>
+     </g>
+     <line class="pin" connectorname="E" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="14.75" x2="14.75" y1="29.1502" y2="21.9501"/>
+     <g class="terminal" fill="none" height="0.000283466" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283465" x="14.75" y="29.1502"/>
+     <g transform="matrix(1, 0, 0, 1, 13.7, 25.5501)">
+      <g>
+       <g transform="rotate(270)">
+        <g>
+         <g transform="matrix(-1, 0, 0, -1, 0.000390625, -1.73125)">
+          <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="0" y="0">2</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+     <line class="pin" connectorname="C" id="connector2pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="14.75" x2="14.75" y1="0.350001" y2="7.55002"/>
+     <g class="terminal" fill="none" height="0.000283466" id="connector2terminal" stroke="none" stroke-width="0" width="0.000283465" x="14.75" y="0.350001"/>
+     <g transform="matrix(1, 0, 0, 1, 13.7, 3.95001)">
+      <g>
+       <g transform="rotate(270)">
+        <g>
+         <g transform="matrix(-1, 0, 0, -1, 0.000390625, -1.73125)">
+          <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="0" y="0">3</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="64720">
+  <g transform="translate(104.784,102.2)">
+   <g transform="matrix(-1,0,0,-1,0,0)">
+    <g id="schematic">
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="14.75" x2="8.98999" y1="7.55002" y2="10.43"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="12.59" x2="14.75" y1="19.0701" y2="21.9501"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="14.75" x2="11.15" y1="21.9501" y2="21.9501"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="11.15" x2="12.59" y1="21.9501" y2="19.0701"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="11.9153" x2="8.42306" y1="20.5327" y2="18.7866"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="11.87" x2="14.03" y1="21.5901" y2="21.5901"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="14.03" x2="12.59" y1="21.5901" y2="19.7901"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="12.59" x2="11.87" y1="19.7901" y2="21.2301"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="11.87" x2="12.95" y1="21.2301" y2="21.2301"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="12.95" x2="12.59" y1="21.2301" y2="20.5101"/>
+     <rect class="other" fill="#000000" height="14.4001" stroke="none" stroke-linecap="round" stroke-width="0" width="2.16" x="6.82999" y="7.55002"/>
+     <line class="pin" connectorname="B" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="0.349999" x2="7.54999" y1="14.75" y2="14.75"/>
+     <g class="terminal" fill="none" height="0.000283466" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283465" x="0.349999" y="14.75"/>
+     <g transform="matrix(-1, 0, 0, -1, 7.90037, 25.669)">
+      <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="3.94999" y="13.7001">1</text>
+     </g>
+     <line class="pin" connectorname="E" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="14.75" x2="14.75" y1="29.1502" y2="21.9501"/>
+     <g class="terminal" fill="none" height="0.000283466" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283465" x="14.75" y="29.1502"/>
+     <g transform="matrix(1, 0, 0, 1, 13.7, 25.5501)">
+      <g>
+       <g transform="rotate(270)">
+        <g>
+         <g transform="matrix(-1, 0, 0, -1, 0.000390625, -1.73125)">
+          <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="0" y="0">2</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+     <line class="pin" connectorname="C" id="connector2pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="14.75" x2="14.75" y1="0.350001" y2="7.55002"/>
+     <g class="terminal" fill="none" height="0.000283466" id="connector2terminal" stroke="none" stroke-width="0" width="0.000283465" x="14.75" y="0.350001"/>
+     <g transform="matrix(1, 0, 0, 1, 13.7, 3.95001)">
+      <g>
+       <g transform="rotate(270)">
+        <g>
+         <g transform="matrix(-1, 0, 0, -1, 0.000390625, -1.73125)">
+          <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="0" y="0">3</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="64750">
+  <g transform="translate(104.784,188.6)">
+   <g transform="matrix(-1,0,0,-1,0,0)">
+    <g id="schematic">
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="14.75" x2="8.98999" y1="7.55002" y2="10.43"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="12.59" x2="14.75" y1="19.0701" y2="21.9501"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="14.75" x2="11.15" y1="21.9501" y2="21.9501"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="11.15" x2="12.59" y1="21.9501" y2="19.0701"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="11.9153" x2="8.42306" y1="20.5327" y2="18.7866"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="11.87" x2="14.03" y1="21.5901" y2="21.5901"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="14.03" x2="12.59" y1="21.5901" y2="19.7901"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="12.59" x2="11.87" y1="19.7901" y2="21.2301"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="11.87" x2="12.95" y1="21.2301" y2="21.2301"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="12.95" x2="12.59" y1="21.2301" y2="20.5101"/>
+     <rect class="other" fill="#000000" height="14.4001" stroke="none" stroke-linecap="round" stroke-width="0" width="2.16" x="6.82999" y="7.55002"/>
+     <line class="pin" connectorname="B" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="0.349999" x2="7.54999" y1="14.75" y2="14.75"/>
+     <g class="terminal" fill="none" height="0.000283466" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283465" x="0.349999" y="14.75"/>
+     <g transform="matrix(-1, 0, 0, -1, 7.90037, 25.669)">
+      <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="3.94999" y="13.7001">1</text>
+     </g>
+     <line class="pin" connectorname="E" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="14.75" x2="14.75" y1="29.1502" y2="21.9501"/>
+     <g class="terminal" fill="none" height="0.000283466" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283465" x="14.75" y="29.1502"/>
+     <g transform="matrix(1, 0, 0, 1, 13.7, 25.5501)">
+      <g>
+       <g transform="rotate(270)">
+        <g>
+         <g transform="matrix(-1, 0, 0, -1, 0.000390625, -1.73125)">
+          <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="0" y="0">2</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+     <line class="pin" connectorname="C" id="connector2pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="14.75" x2="14.75" y1="0.350001" y2="7.55002"/>
+     <g class="terminal" fill="none" height="0.000283466" id="connector2terminal" stroke="none" stroke-width="0" width="0.000283465" x="14.75" y="0.350001"/>
+     <g transform="matrix(1, 0, 0, 1, 13.7, 3.95001)">
+      <g>
+       <g transform="rotate(270)">
+        <g>
+         <g transform="matrix(-1, 0, 0, -1, 0.000390625, -1.73125)">
+          <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="0" y="0">3</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="78370">
+  <g transform="translate(240.873,29.49)">
+   <g id="schematic" >
+    <rect fill="none" height="144" id="symbol" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.72" width="72" x="7.56"  y="0.36"/>
+    <text fill="#000000" font-family="Droid Sans" font-size="4.32" id="label" text-anchor="middle" x="43.56"  y="72.36">ESP32 DevKit V4</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin0num" text-anchor="end" x="5.4"  y="6.12">1</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin0label" text-anchor="start" x="9"  y="8.424">3V3</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin1num" text-anchor="end" x="5.4"  y="13.32">2</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin1label" text-anchor="start" x="9"  y="15.624">EN</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin2num" text-anchor="end" x="5.4"  y="20.52">3</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin2label" text-anchor="start" x="9"  y="22.824">VP</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin3num" text-anchor="end" x="5.4"  y="27.72">4</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin3label" text-anchor="start" x="9"  y="30.024">VN</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin4num" text-anchor="end" x="5.4"  y="34.92">5</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin4label" text-anchor="start" x="9"  y="37.224">34</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin5num" text-anchor="end" x="5.4"  y="42.12">6</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin5label" text-anchor="start" x="9"  y="44.424">35</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin6num" text-anchor="end" x="5.4"  y="49.32">7</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin6label" text-anchor="start" x="9"  y="51.624">32</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin7num" text-anchor="end" x="5.4"  y="56.52">8</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin7label" text-anchor="start" x="9"  y="58.824">33</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin8num" text-anchor="end" x="5.4"  y="63.72">9</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin8label" text-anchor="start" x="9"  y="66.024">25</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin9num" text-anchor="end" x="5.4"  y="70.92">10</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin9label" text-anchor="start" x="9"  y="73.224">26</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin10num" text-anchor="end" x="5.4"  y="78.12">11</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin10label" text-anchor="start" x="9"  y="80.424">27</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin11num" text-anchor="end" x="5.4"  y="85.32">12</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin11label" text-anchor="start" x="9"  y="87.624">14</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin12num" text-anchor="end" x="5.4"  y="92.52">13</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin12label" text-anchor="start" x="9"  y="94.824">12</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin13num" text-anchor="end" x="5.4"  y="99.72">14</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin13label" text-anchor="start" x="9"  y="102.024">GND</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin14num" text-anchor="end" x="5.4"  y="106.92">15</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin14label" text-anchor="start" x="9"  y="109.224">13</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin15num" text-anchor="end" x="5.4"  y="114.12">16</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin15label" text-anchor="start" x="9"  y="116.424">D2</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin16num" text-anchor="end" x="5.4"  y="121.32">17</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin16label" text-anchor="start" x="9"  y="123.624">D3</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin17num" text-anchor="end" x="5.4"  y="128.52">18</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin17label" text-anchor="start" x="9"  y="130.824">CMD</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin18num" text-anchor="end" x="5.4"  y="135.72">19</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin18label" text-anchor="start" x="9"  y="138.024">5V</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin19num" text-anchor="start" x="81.72"  y="135.72">20</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin19label" text-anchor="end" x="78.12"  y="138.024">CLK</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin20num" text-anchor="start" x="81.72"  y="128.52">21</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin20label" text-anchor="end" x="78.12"  y="130.824">D0</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin21num" text-anchor="start" x="81.72"  y="121.32">22</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin21label" text-anchor="end" x="78.12"  y="123.624">D1</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin22num" text-anchor="start" x="81.72"  y="114.12">23</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin22label" text-anchor="end" x="78.12"  y="116.424">15</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin23num" text-anchor="start" x="81.72"  y="106.92">24</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin23label" text-anchor="end" x="78.12"  y="109.224">2</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin24num" text-anchor="start" x="81.72"  y="99.72">25</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin24label" text-anchor="end" x="78.12"  y="102.024">0</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin25num" text-anchor="start" x="81.72"  y="92.52">26</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin25label" text-anchor="end" x="78.12"  y="94.824">4</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin26num" text-anchor="start" x="81.72"  y="85.32">27</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin26label" text-anchor="end" x="78.12"  y="87.624">16</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin27num" text-anchor="start" x="81.72"  y="78.12">28</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin27label" text-anchor="end" x="78.12"  y="80.424">17</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin28num" text-anchor="start" x="81.72"  y="70.92">29</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin28label" text-anchor="end" x="78.12"  y="73.224">5</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin29num" text-anchor="start" x="81.72"  y="63.72">30</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin29label" text-anchor="end" x="78.12"  y="66.024">18</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin30num" text-anchor="start" x="81.72"  y="56.52">31</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin30label" text-anchor="end" x="78.12"  y="58.824">19</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin31num" text-anchor="start" x="81.72"  y="49.32">32</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin31label" text-anchor="end" x="78.12"  y="51.624">GND</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin32num" text-anchor="start" x="81.72"  y="42.12">33</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin32label" text-anchor="end" x="78.12"  y="44.424">21</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin33num" text-anchor="start" x="81.72"  y="34.92">34</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin33label" text-anchor="end" x="78.12"  y="37.224">RX</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin34num" text-anchor="start" x="81.72"  y="27.72">35</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin34label" text-anchor="end" x="78.12"  y="30.024">TX</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin35num" text-anchor="start" x="81.72"  y="20.52">36</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin35label" text-anchor="end" x="78.12"  y="22.824">22</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin36num" text-anchor="start" x="81.72"  y="13.32">37</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin36label" text-anchor="end" x="78.12"  y="15.624">23</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="2.52" id="pin37num" text-anchor="start" x="81.72"  y="6.12">38</text>
+    <text fill="#555555" font-family="Droid Sans" font-size="3.528" id="pin37label" text-anchor="end" x="78.12"  y="8.424">GND</text>
+    <line fill="none" id="connector0pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="7.56" y2="7.56"/>
+    <g fill="none" height="0.72" id="connector0terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="7.2"/>
+    <line fill="none" id="connector1pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="14.76" y2="14.76"/>
+    <g fill="none" height="0.72" id="connector1terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="14.4"/>
+    <line fill="none" id="connector2pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="21.96" y2="21.96"/>
+    <g fill="none" height="0.72" id="connector2terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="21.6"/>
+    <line fill="none" id="connector3pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="29.16" y2="29.16"/>
+    <g fill="none" height="0.72" id="connector3terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="28.8"/>
+    <line fill="none" id="connector4pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="36.36" y2="36.36"/>
+    <g fill="none" height="0.72" id="connector4terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="36"/>
+    <line fill="none" id="connector5pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="43.56" y2="43.56"/>
+    <g fill="none" height="0.72" id="connector5terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="43.2"/>
+    <line fill="none" id="connector6pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="50.76" y2="50.76"/>
+    <g fill="none" height="0.72" id="connector6terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="50.4"/>
+    <line fill="none" id="connector7pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="57.96" y2="57.96"/>
+    <g fill="none" height="0.72" id="connector7terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="57.6"/>
+    <line fill="none" id="connector8pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="65.16" y2="65.16"/>
+    <g fill="none" height="0.72" id="connector8terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="64.8"/>
+    <line fill="none" id="connector9pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="72.36" y2="72.36"/>
+    <g fill="none" height="0.72" id="connector9terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="72"/>
+    <line fill="none" id="connector10pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="79.56" y2="79.56"/>
+    <g fill="none" height="0.72" id="connector10terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="79.2"/>
+    <line fill="none" id="connector11pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="86.76" y2="86.76"/>
+    <g fill="none" height="0.72" id="connector11terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="86.4"/>
+    <line fill="none" id="connector12pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="93.96" y2="93.96"/>
+    <g fill="none" height="0.72" id="connector12terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="93.6"/>
+    <line fill="none" id="connector13pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="101.16" y2="101.16"/>
+    <g fill="none" height="0.72" id="connector13terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="100.8"/>
+    <line fill="none" id="connector14pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="108.36" y2="108.36"/>
+    <g fill="none" height="0.72" id="connector14terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="108"/>
+    <line fill="none" id="connector15pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="115.56" y2="115.56"/>
+    <g fill="none" height="0.72" id="connector15terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="115.2"/>
+    <line fill="none" id="connector16pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="122.76" y2="122.76"/>
+    <g fill="none" height="0.72" id="connector16terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="122.4"/>
+    <line fill="none" id="connector17pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="129.96" y2="129.96"/>
+    <g fill="none" height="0.72" id="connector17terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="129.6"/>
+    <line fill="none" id="connector18pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="7.56" x2="0.36"  y1="137.16" y2="137.16"/>
+    <g fill="none" height="0.72" id="connector18terminal" stroke="none" stroke-width="0" width="0.72" x="0"  y="136.8"/>
+    <line fill="none" id="connector19pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="137.16" y2="137.16"/>
+    <g fill="none" height="0.72" id="connector19terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="136.8"/>
+    <line fill="none" id="connector20pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="129.96" y2="129.96"/>
+    <g fill="none" height="0.72" id="connector20terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="129.6"/>
+    <line fill="none" id="connector21pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="122.76" y2="122.76"/>
+    <g fill="none" height="0.72" id="connector21terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="122.4"/>
+    <line fill="none" id="connector22pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="115.56" y2="115.56"/>
+    <g fill="none" height="0.72" id="connector22terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="115.2"/>
+    <line fill="none" id="connector23pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="108.36" y2="108.36"/>
+    <g fill="none" height="0.72" id="connector23terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="108"/>
+    <line fill="none" id="connector24pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="101.16" y2="101.16"/>
+    <g fill="none" height="0.72" id="connector24terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="100.8"/>
+    <line fill="none" id="connector25pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="93.96" y2="93.96"/>
+    <g fill="none" height="0.72" id="connector25terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="93.6"/>
+    <line fill="none" id="connector26pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="86.76" y2="86.76"/>
+    <g fill="none" height="0.72" id="connector26terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="86.4"/>
+    <line fill="none" id="connector27pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="79.56" y2="79.56"/>
+    <g fill="none" height="0.72" id="connector27terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="79.2"/>
+    <line fill="none" id="connector28pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="72.36" y2="72.36"/>
+    <g fill="none" height="0.72" id="connector28terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="72"/>
+    <line fill="none" id="connector29pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="65.16" y2="65.16"/>
+    <g fill="none" height="0.72" id="connector29terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="64.8"/>
+    <line fill="none" id="connector30pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="57.96" y2="57.96"/>
+    <g fill="none" height="0.72" id="connector30terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="57.6"/>
+    <line fill="none" id="connector31pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="50.76" y2="50.76"/>
+    <g fill="none" height="0.72" id="connector31terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="50.4"/>
+    <line fill="none" id="connector32pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="43.56" y2="43.56"/>
+    <g fill="none" height="0.72" id="connector32terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="43.2"/>
+    <line fill="none" id="connector33pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="36.36" y2="36.36"/>
+    <g fill="none" height="0.72" id="connector33terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="36"/>
+    <line fill="none" id="connector34pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="29.16" y2="29.16"/>
+    <g fill="none" height="0.72" id="connector34terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="28.8"/>
+    <line fill="none" id="connector35pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="21.96" y2="21.96"/>
+    <g fill="none" height="0.72" id="connector35terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="21.6"/>
+    <line fill="none" id="connector36pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="14.76" y2="14.76"/>
+    <g fill="none" height="0.72" id="connector36terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="14.4"/>
+    <line fill="none" id="connector37pin" stroke="#555555" stroke-linecap="round" stroke-width="0.72" x1="79.56" x2="86.76"  y1="7.56" y2="7.56"/>
+    <g fill="none" height="0.72" id="connector37terminal" stroke="none" stroke-width="0" width="0.72" x="86.4"  y="7.2"/>
+   </g>
+  </g>
+ </g>
+ <g partID="80090">
+  <g transform="translate(334.483,48.3539)">
+   <g id="schematic" >
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="7.55002" x2="8.63003"  y1="3.096" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="8.63003" x2="10.43"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="10.43" x2="12.23"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="12.23" x2="14.03"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="14.03" x2="15.8301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="15.8301" x2="17.6301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="17.6301" x2="19.4301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="19.4301" x2="21.2301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="21.2301" x2="21.9501"  y1="5.976" y2="3.096"/>
+    <line class="pin" connectorname="2" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="29.1502" x2="21.9501"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283466" x="29.1502"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="25.5501"  y="2.046">2</text>
+    <line class="pin" connectorname="1" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="0.350001" x2="7.55002"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283466" x="0.350001"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="3.95001"  y="2.046">1</text>
+   </g>
+  </g>
+ </g>
+ <g partID="80190">
+  <g transform="translate(334.483,69.9539)">
+   <g id="schematic" >
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="7.55002" x2="8.63003"  y1="3.096" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="8.63003" x2="10.43"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="10.43" x2="12.23"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="12.23" x2="14.03"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="14.03" x2="15.8301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="15.8301" x2="17.6301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="17.6301" x2="19.4301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="19.4301" x2="21.2301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="21.2301" x2="21.9501"  y1="5.976" y2="3.096"/>
+    <line class="pin" connectorname="2" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="29.1502" x2="21.9501"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283466" x="29.1502"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="25.5501"  y="2.046">2</text>
+    <line class="pin" connectorname="1" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="0.350001" x2="7.55002"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283466" x="0.350001"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="3.95001"  y="2.046">1</text>
+   </g>
+  </g>
+ </g>
+ <g partID="81590">
+  <g transform="translate(294.845,271.5)">
+   <g transform="matrix(0,-1,1,0,0,0)">
+    <g id="schematic">
+     <line fill="none" stroke="#000000" stroke-linecap="round" stroke-width="0.9" x1="22.05" x2="0.45" y1="11.188" y2="11.188"/>
+     <line fill="none" stroke="#000000" stroke-linecap="round" stroke-width="0.9" x1="14.851" x2="7.65" y1="14.788" y2="14.788"/>
+     <line fill="none" stroke="#000000" stroke-linecap="round" stroke-width="0.9" x1="22.05" x2="0.45" y1="18.388" y2="18.388"/>
+     <line fill="none" stroke="#000000" stroke-linecap="round" stroke-width="0.9" x1="14.851" x2="7.65" y1="21.988" y2="21.988"/>
+     <line fill="none" stroke="#000000" stroke-linecap="round" stroke-width="0.75" x1="11.25" x2="11.25" y1="7.588" y2="11.188"/>
+     <line fill="none" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.75" x1="11.25" x2="11.25" y1="29.188" y2="21.988"/>
+     <g fill="none" height="0" id="connector1terminal" width="0" x="11.25" y="29.188"/>
+     <g transform="matrix(1, 0, 0, 1, 12.3809, 26.3574)">
+      <text fill="#8C8C8C" font-family="'DroidSans'" font-size="2.5">1</text>
+     </g>
+     <line fill="none" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.75" x1="11.25" x2="11.25" y1="0.388" y2="7.588"/>
+     <g fill="none" height="0" id="connector0terminal" width="0" x="11.25" y="0.388"/>
+     <g transform="matrix(1, 0, 0, 1, 12.3809, 4.7578)">
+      <text fill="#8C8C8C" font-family="'DroidSans'" font-size="2.5">2</text>
+     </g>
+     <g transform="matrix(1, 0, 0, 1, 7.8984, 4.7578)">
+      <text fill="#F8141F" font-family="'DroidSans'" font-size="2.5">+</text>
+     </g>
+     <g transform="matrix(1, 0, 0, 1, 8.792, 26.0723)">
+      <text font-family="'DroidSans'" font-size="2.5">-</text>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="98220">
+  <g transform="translate(125.683,91.5539)">
+   <g id="schematic" >
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="7.55002" x2="8.63003"  y1="3.096" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="8.63003" x2="10.43"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="10.43" x2="12.23"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="12.23" x2="14.03"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="14.03" x2="15.8301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="15.8301" x2="17.6301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="17.6301" x2="19.4301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="19.4301" x2="21.2301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="21.2301" x2="21.9501"  y1="5.976" y2="3.096"/>
+    <line class="pin" connectorname="2" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="29.1502" x2="21.9501"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283466" x="29.1502"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="25.5501"  y="2.046">2</text>
+    <line class="pin" connectorname="1" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="0.350001" x2="7.55002"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283466" x="0.350001"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="3.95001"  y="2.046">1</text>
+   </g>
+  </g>
+ </g>
+ <g partID="98320">
+  <g transform="translate(125.683,127.554)">
+   <g id="schematic" >
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="7.55002" x2="8.63003"  y1="3.096" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="8.63003" x2="10.43"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="10.43" x2="12.23"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="12.23" x2="14.03"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="14.03" x2="15.8301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="15.8301" x2="17.6301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="17.6301" x2="19.4301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="19.4301" x2="21.2301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="21.2301" x2="21.9501"  y1="5.976" y2="3.096"/>
+    <line class="pin" connectorname="2" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="29.1502" x2="21.9501"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283466" x="29.1502"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="25.5501"  y="2.046">2</text>
+    <line class="pin" connectorname="1" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="0.350001" x2="7.55002"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283466" x="0.350001"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="3.95001"  y="2.046">1</text>
+   </g>
+  </g>
+ </g>
+ <g partID="98410">
+  <g transform="translate(125.683,163.554)">
+   <g id="schematic" >
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="7.55002" x2="8.63003"  y1="3.096" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="8.63003" x2="10.43"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="10.43" x2="12.23"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="12.23" x2="14.03"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="14.03" x2="15.8301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="15.8301" x2="17.6301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="17.6301" x2="19.4301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="19.4301" x2="21.2301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="21.2301" x2="21.9501"  y1="5.976" y2="3.096"/>
+    <line class="pin" connectorname="2" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="29.1502" x2="21.9501"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283466" x="29.1502"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="25.5501"  y="2.046">2</text>
+    <line class="pin" connectorname="1" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="0.350001" x2="7.55002"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283466" x="0.350001"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="3.95001"  y="2.046">1</text>
+   </g>
+  </g>
+ </g>
+ <g partID="116830">
+  <g transform="translate(27.7333,135.15)">
+   <g transform="matrix(-1,0,0,-1,0,0)">
+    <g id="schematic">
+     <rect fill="none" height="22.896" id="outerbox" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" width="10.2959" x="7.07194" y="0.252"/>
+     <g fill="none" id="section0">
+      <line gorn="0.1.0" id="line4476" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="4.5" y2="4.5"/>
+      <line gorn="0.1.0" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="4.5" y2="4.5"/>
+      <circle cx="12.2199" cy="4.5" id="connector3pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+      <g height="1.44" id="connector0terminal" width="1.43999" x="1.95268e-09" y="3.78"/>
+      <g height="1.44" id="connector3terminal" width="1.43999" x="14.3999" y="3.78"/>
+     </g>
+     <g fill="none" id="section1">
+      <line gorn="0.1.0" id="line4478" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="11.7" y2="11.7"/>
+      <line gorn="0.1.0" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="11.7" y2="11.7"/>
+      <circle cx="12.2199" cy="11.7" id="connector4pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+      <g height="1.44" id="connector1terminal" width="1.43999" x="3.17547e-08" y="10.98"/>
+      <g height="1.44" id="connector4terminal" width="1.43999" x="14.3999" y="10.98"/>
+     </g>
+     <g fill="none" id="section2">
+      <line gorn="0.1.0" id="line4480" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="18.9" y2="18.9"/>
+      <line gorn="0.1.0" id="connector2pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="18.9" y2="18.9"/>
+      <circle cx="12.2199" cy="18.9" id="connector5pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+      <g height="1.44" id="connector2terminal" width="1.43999" x="1.95268e-09" y="18.18"/>
+      <g height="1.44" id="connector5terminal" width="1.43999" x="14.3999" y="18.18"/>
+     </g>
+     <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label0" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="3.31201">
+      <g transform="matrix(-1, 0, 0, -1, 8.70296, 4.89278)">
+       <text id="tspan3384" x="5.03995" y="3.31201">1</text>
+      </g>
+     </g>
+     <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label1" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="10.512">
+      <g transform="matrix(-1, 0, 0, -1, 8.70296, 19.2928)">
+       <text id="tspan4188" x="5.03995" y="10.512">2</text>
+      </g>
+     </g>
+     <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label2" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="17.712">
+      <g transform="matrix(-1, 0, 0, -1, 8.70296, 33.6928)">
+       <text id="tspan4192" x="5.03995" y="17.712">3</text>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="117490">
+  <g transform="translate(76.3535,48.75)">
+   <g transform="matrix(-1,0,0,-1,0,0)">
+    <g id="schematic">
+     <rect fill="none" height="15.696" id="outerbox" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" width="10.2959" x="7.07194" y="0.252"/>
+     <g fill="none" id="section0">
+      <line gorn="0.1.0" id="line4476" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="4.5" y2="4.5"/>
+      <line gorn="0.1.0" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="4.5" y2="4.5"/>
+      <circle cx="12.2199" cy="4.5" id="connector2pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+      <g height="1.44" id="connector0terminal" width="1.43999" x="1.95268e-09" y="3.78"/>
+      <g height="1.44" id="connector2terminal" width="1.43999" x="14.3999" y="3.78"/>
+     </g>
+     <g fill="none" id="section1">
+      <line gorn="0.1.0" id="line4478" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="11.7" y2="11.7"/>
+      <line gorn="0.1.0" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="11.7" y2="11.7"/>
+      <circle cx="12.2199" cy="11.7" id="connector3pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+      <g height="1.44" id="connector1terminal" width="1.43999" x="3.17547e-08" y="10.98"/>
+      <g height="1.44" id="connector3terminal" width="1.43999" x="14.3999" y="10.98"/>
+     </g>
+     <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label0" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="3.31201">
+      <g transform="matrix(-1, 0, 0, -1, 8.70296, 4.89278)">
+       <text id="tspan3384" x="5.03995" y="3.31201">1</text>
+      </g>
+     </g>
+     <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label1" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="10.512">
+      <g transform="matrix(-1, 0, 0, -1, 8.70296, 19.2928)">
+       <text id="tspan4188" x="5.03995" y="10.512">2</text>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="118370">
+  <g transform="translate(147.283,33.9539)">
+   <g id="schematic" >
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="7.55002" x2="8.63003"  y1="3.096" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="8.63003" x2="10.43"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="10.43" x2="12.23"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="12.23" x2="14.03"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="14.03" x2="15.8301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="15.8301" x2="17.6301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="17.6301" x2="19.4301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="19.4301" x2="21.2301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="21.2301" x2="21.9501"  y1="5.976" y2="3.096"/>
+    <line class="pin" connectorname="2" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="29.1502" x2="21.9501"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283466" x="29.1502"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="25.5501"  y="2.046">2</text>
+    <line class="pin" connectorname="1" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="0.350001" x2="7.55002"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283466" x="0.350001"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="3.95001"  y="2.046">1</text>
+   </g>
+  </g>
+ </g>
+ <g partID="118720">
+  <g transform="translate(183.283,41.1539)">
+   <g id="schematic" >
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="7.55002" x2="8.63003"  y1="3.096" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="8.63003" x2="10.43"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="10.43" x2="12.23"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="12.23" x2="14.03"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="14.03" x2="15.8301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="15.8301" x2="17.6301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="17.6301" x2="19.4301"  y1="5.976" y2="0.216"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="19.4301" x2="21.2301"  y1="0.216" y2="5.976"/>
+    <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="21.2301" x2="21.9501"  y1="5.976" y2="3.096"/>
+    <line class="pin" connectorname="2" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="29.1502" x2="21.9501"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283466" x="29.1502"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="25.5501"  y="2.046">2</text>
+    <line class="pin" connectorname="1" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="0.350001" x2="7.55002"  y1="3.096" y2="3.096"/>
+    <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283466" x="0.350001"  y="3.096"/>
+    <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="3.95001"  y="2.046">1</text>
+   </g>
+  </g>
+ </g>
+ <g partID="120800">
+  <g transform="translate(298.483,222.81)">
+   <g transform="matrix(-2.22045e-16,-1,1,-2.22045e-16,0,0)">
+    <g id="schematic">
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="5.76" x2="5.76" y1="7.54999" y2="8.98999"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="5.76" x2="5.76" y1="14.75" y2="13.31"/>
+     <rect class="other" fill="#000000" height="1.44" stroke="none" stroke-linecap="round" stroke-width="0" width="11.52" x="0" y="11.87"/>
+     <rect class="other" fill="#000000" height="1.44" stroke="none" stroke-linecap="round" stroke-width="0" width="11.52" x="0" y="8.98999"/>
+     <line class="pin" connectorname="1" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="5.76" x2="5.76" y1="0.349999" y2="7.54999"/>
+     <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283465" x="5.76" y="0.349999"/>
+     <g transform="matrix(1, 0, 0, 1, 4.70999, 3.94999)">
+      <g>
+       <g transform="rotate(270)">
+        <g>
+         <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="0" y="0">1</text>
+        </g>
+       </g>
+      </g>
+     </g>
+     <line class="pin" connectorname="2" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="5.76" x2="5.76" y1="21.95" y2="14.75"/>
+     <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283465" x="5.76" y="21.95"/>
+     <g transform="matrix(1, 0, 0, 1, 4.70999, 18.35)">
+      <g>
+       <g transform="rotate(270)">
+        <g>
+         <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="0" y="0">2</text>
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="120850">
+  <g transform="translate(320.784,187.89)">
+   <g transform="matrix(0,1,-1,0,0,0)">
+    <g id="schematic">
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.72" x1="0.36" x2="14.76" y1="7.54999" y2="7.54999"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432" x1="7.56" x2="7.56" y1="10.43" y2="14.75"/>
+     <path class="other" d="M7.56,10.3846A11.4922,11.4922,0,0,1,14.616,12.806" fill="none" stroke="#000000" stroke-width="0.72"/>
+     <path class="other" d="M0.567213,12.7952A11.5191,11.5191,0,0,1,7.56,10.4303" fill="none" stroke="#000000" stroke-width="0.72"/>
+     <rect class="other" fill="#000000" height="0.36" stroke="none" stroke-linecap="round" stroke-width="0" width="2.52" x="1.17354" y="5.29645"/>
+     <rect class="other" fill="#000000" height="2.52" stroke="none" stroke-linecap="round" stroke-width="0" width="0.36" x="2.25354" y="4.21645"/>
+     <line class="pin" connectorname="+" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="7.56" x2="7.56" y1="0.349999" y2="7.54999"/>
+     <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283465" x="7.56" y="0.349999"/>
+     <g transform="matrix(1, 0, 0, 1, 6.50999, 3.94999)">
+      <g>
+       <g transform="rotate(270)">
+        <g>
+         <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="0" y="0">2</text>
+        </g>
+       </g>
+      </g>
+     </g>
+     <line class="pin" connectorname="-" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.699999" x1="7.56" x2="7.56" y1="21.95" y2="14.75"/>
+     <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283465" x="7.56" y="21.95"/>
+     <g transform="matrix(1, 0, 0, 1, 6.50999, 18.35)">
+      <g>
+       <g transform="rotate(270)">
+        <g>
+         <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.5" stroke="none" stroke-width="0" text-anchor="middle" x="0" y="0">1</text>
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="128900">
+  <g transform="translate(442.113,39.75)">
+   <g id="schematic">
+    <rect fill="none" height="30.096" id="outerbox" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" width="10.2959" x="7.07194" y="0.252"/>
+    <g fill="none" id="section0">
+     <line gorn="0.1.0" id="line4476" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="4.5" y2="4.5"/>
+     <line gorn="0.1.0" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="4.5" y2="4.5"/>
+     <circle cx="12.2199" cy="4.5" id="connector4pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector0terminal" width="1.43999" x="1.95268e-09" y="3.78"/>
+     <g height="1.44" id="connector4terminal" width="1.43999" x="14.3999" y="3.78"/>
+    </g>
+    <g fill="none" id="section1">
+     <line gorn="0.1.0" id="line4478" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="11.7" y2="11.7"/>
+     <line gorn="0.1.0" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="11.7" y2="11.7"/>
+     <circle cx="12.2199" cy="11.7" id="connector5pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector1terminal" width="1.43999" x="3.17547e-08" y="10.98"/>
+     <g height="1.44" id="connector5terminal" width="1.43999" x="14.3999" y="10.98"/>
+    </g>
+    <g fill="none" id="section2">
+     <line gorn="0.1.0" id="line4480" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="18.9" y2="18.9"/>
+     <line gorn="0.1.0" id="connector2pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="18.9" y2="18.9"/>
+     <circle cx="12.2199" cy="18.9" id="connector6pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector2terminal" width="1.43999" x="1.95268e-09" y="18.18"/>
+     <g height="1.44" id="connector6terminal" width="1.43999" x="14.3999" y="18.18"/>
+    </g>
+    <g fill="none" id="section3">
+     <line gorn="0.1.0" id="line4482" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="26.1" y2="26.1"/>
+     <line gorn="0.1.0" id="connector3pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="26.1" y2="26.1"/>
+     <circle cx="12.2199" cy="26.1" id="connector7pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector3terminal" width="1.43999" x="1.95268e-09" y="25.38"/>
+     <g height="1.44" id="connector7terminal" width="1.43999" x="14.3999" y="25.38"/>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label0" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="3.31201">
+     <text id="tspan3384" x="5.03995" y="3.31201">1</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label1" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="10.512">
+     <text id="tspan4188" x="5.03995" y="10.512">2</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label2" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="17.712">
+     <text id="tspan4192" x="5.03995" y="17.712">3</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label3" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="24.912">
+     <text id="tspan4196" x="5.03995" y="24.912">4</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="130130">
+  <g transform="translate(442.113,97.35)">
+   <g id="schematic">
+    <rect fill="none" height="30.096" id="outerbox" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" width="10.2959" x="7.07194" y="0.252"/>
+    <g fill="none" id="section0">
+     <line gorn="0.1.0" id="line4476" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="4.5" y2="4.5"/>
+     <line gorn="0.1.0" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="4.5" y2="4.5"/>
+     <circle cx="12.2199" cy="4.5" id="connector4pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector0terminal" width="1.43999" x="1.95268e-09" y="3.78"/>
+     <g height="1.44" id="connector4terminal" width="1.43999" x="14.3999" y="3.78"/>
+    </g>
+    <g fill="none" id="section1">
+     <line gorn="0.1.0" id="line4478" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="11.7" y2="11.7"/>
+     <line gorn="0.1.0" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="11.7" y2="11.7"/>
+     <circle cx="12.2199" cy="11.7" id="connector5pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector1terminal" width="1.43999" x="3.17547e-08" y="10.98"/>
+     <g height="1.44" id="connector5terminal" width="1.43999" x="14.3999" y="10.98"/>
+    </g>
+    <g fill="none" id="section2">
+     <line gorn="0.1.0" id="line4480" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="18.9" y2="18.9"/>
+     <line gorn="0.1.0" id="connector2pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="18.9" y2="18.9"/>
+     <circle cx="12.2199" cy="18.9" id="connector6pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector2terminal" width="1.43999" x="1.95268e-09" y="18.18"/>
+     <g height="1.44" id="connector6terminal" width="1.43999" x="14.3999" y="18.18"/>
+    </g>
+    <g fill="none" id="section3">
+     <line gorn="0.1.0" id="line4482" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="26.1" y2="26.1"/>
+     <line gorn="0.1.0" id="connector3pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="26.1" y2="26.1"/>
+     <circle cx="12.2199" cy="26.1" id="connector7pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector3terminal" width="1.43999" x="1.95268e-09" y="25.38"/>
+     <g height="1.44" id="connector7terminal" width="1.43999" x="14.3999" y="25.38"/>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label0" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="3.31201">
+     <text id="tspan3384" x="5.03995" y="3.31201">1</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label1" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="10.512">
+     <text id="tspan4188" x="5.03995" y="10.512">2</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label2" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="17.712">
+     <text id="tspan4192" x="5.03995" y="17.712">3</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label3" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="24.912">
+     <text id="tspan4196" x="5.03995" y="24.912">4</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="153350">
+  <g transform="translate(442.113,154.95)">
+   <g id="schematic">
+    <rect fill="none" height="30.096" id="outerbox" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" width="10.2959" x="7.07194" y="0.252"/>
+    <g fill="none" id="section0">
+     <line gorn="0.1.0" id="line4476" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="4.5" y2="4.5"/>
+     <line gorn="0.1.0" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="4.5" y2="4.5"/>
+     <circle cx="12.2199" cy="4.5" id="connector4pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector0terminal" width="1.43999" x="1.95268e-09" y="3.78"/>
+     <g height="1.44" id="connector4terminal" width="1.43999" x="14.3999" y="3.78"/>
+    </g>
+    <g fill="none" id="section1">
+     <line gorn="0.1.0" id="line4478" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="11.7" y2="11.7"/>
+     <line gorn="0.1.0" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="11.7" y2="11.7"/>
+     <circle cx="12.2199" cy="11.7" id="connector5pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector1terminal" width="1.43999" x="3.17547e-08" y="10.98"/>
+     <g height="1.44" id="connector5terminal" width="1.43999" x="14.3999" y="10.98"/>
+    </g>
+    <g fill="none" id="section2">
+     <line gorn="0.1.0" id="line4480" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="18.9" y2="18.9"/>
+     <line gorn="0.1.0" id="connector2pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="18.9" y2="18.9"/>
+     <circle cx="12.2199" cy="18.9" id="connector6pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector2terminal" width="1.43999" x="1.95268e-09" y="18.18"/>
+     <g height="1.44" id="connector6terminal" width="1.43999" x="14.3999" y="18.18"/>
+    </g>
+    <g fill="none" id="section3">
+     <line gorn="0.1.0" id="line4482" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="26.1" y2="26.1"/>
+     <line gorn="0.1.0" id="connector3pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="26.1" y2="26.1"/>
+     <circle cx="12.2199" cy="26.1" id="connector7pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector3terminal" width="1.43999" x="1.95268e-09" y="25.38"/>
+     <g height="1.44" id="connector7terminal" width="1.43999" x="14.3999" y="25.38"/>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label0" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="3.31201">
+     <text id="tspan3384" x="5.03995" y="3.31201">1</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label1" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="10.512">
+     <text id="tspan4188" x="5.03995" y="10.512">2</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label2" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="17.712">
+     <text id="tspan4192" x="5.03995" y="17.712">3</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label3" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="24.912">
+     <text id="tspan4196" x="5.03995" y="24.912">4</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="155110">
+  <g transform="translate(442.113,198.15)">
+   <g id="schematic">
+    <rect fill="none" height="30.096" id="outerbox" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" width="10.2959" x="7.07194" y="0.252"/>
+    <g fill="none" id="section0">
+     <line gorn="0.1.0" id="line4476" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="4.5" y2="4.5"/>
+     <line gorn="0.1.0" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="4.5" y2="4.5"/>
+     <circle cx="12.2199" cy="4.5" id="connector4pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector0terminal" width="1.43999" x="1.95268e-09" y="3.78"/>
+     <g height="1.44" id="connector4terminal" width="1.43999" x="14.3999" y="3.78"/>
+    </g>
+    <g fill="none" id="section1">
+     <line gorn="0.1.0" id="line4478" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="11.7" y2="11.7"/>
+     <line gorn="0.1.0" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="11.7" y2="11.7"/>
+     <circle cx="12.2199" cy="11.7" id="connector5pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector1terminal" width="1.43999" x="3.17547e-08" y="10.98"/>
+     <g height="1.44" id="connector5terminal" width="1.43999" x="14.3999" y="10.98"/>
+    </g>
+    <g fill="none" id="section2">
+     <line gorn="0.1.0" id="line4480" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="18.9" y2="18.9"/>
+     <line gorn="0.1.0" id="connector2pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="18.9" y2="18.9"/>
+     <circle cx="12.2199" cy="18.9" id="connector6pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector2terminal" width="1.43999" x="1.95268e-09" y="18.18"/>
+     <g height="1.44" id="connector6terminal" width="1.43999" x="14.3999" y="18.18"/>
+    </g>
+    <g fill="none" id="section3">
+     <line gorn="0.1.0" id="line4482" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.503996" x1="0.719994" x2="9.31362" y1="26.1" y2="26.1"/>
+     <line gorn="0.1.0" id="connector3pin" stroke="#787878" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.496796" x1="0.719994" x2="7.91993" y1="26.1" y2="26.1"/>
+     <circle cx="12.2199" cy="26.1" id="connector7pin" r="2.89997" stroke="#787878" stroke-width="0.503996"/>
+     <g height="1.44" id="connector3terminal" width="1.43999" x="1.95268e-09" y="25.38"/>
+     <g height="1.44" id="connector7terminal" width="1.43999" x="14.3999" y="25.38"/>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label0" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="3.31201">
+     <text id="tspan3384" x="5.03995" y="3.31201">1</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label1" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="10.512">
+     <text id="tspan4188" x="5.03995" y="10.512">2</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label2" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="17.712">
+     <text id="tspan4192" x="5.03995" y="17.712">3</text>
+    </g>
+    <g fill="#555555" font-family="'Droid Sans'" font-size="2.49998" id="label3" line-height="125%" style="word-spacing:0px;letter-spacing:0px;text-anchor:end;text-align:end" x="5.03995" xml:space="preserve" y="24.912">
+     <text id="tspan4196" x="5.03995" y="24.912">4</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="158740">
+  <g transform="translate(381.13,15.0999)">
+   <g transform="matrix(0,1,-1,0,0,0)">
+    <g id="schematic" >
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="7.55002" x2="8.63003"  y1="3.096" y2="0.216"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="8.63003" x2="10.43"  y1="0.216" y2="5.976"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="10.43" x2="12.23"  y1="5.976" y2="0.216"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="12.23" x2="14.03"  y1="0.216" y2="5.976"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="14.03" x2="15.8301"  y1="5.976" y2="0.216"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="15.8301" x2="17.6301"  y1="0.216" y2="5.976"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="17.6301" x2="19.4301"  y1="5.976" y2="0.216"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="19.4301" x2="21.2301"  y1="0.216" y2="5.976"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="21.2301" x2="21.9501"  y1="5.976" y2="3.096"/>
+     <line class="pin" connectorname="2" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="29.1502" x2="21.9501"  y1="3.096" y2="3.096"/>
+     <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283466" x="29.1502"  y="3.096"/>
+     <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="25.5501"  y="2.046">2</text>
+     <line class="pin" connectorname="1" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="0.350001" x2="7.55002"  y1="3.096" y2="3.096"/>
+     <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283466" x="0.350001"  y="3.096"/>
+     <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="3.95001"  y="2.046">1</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="158770">
+  <g transform="translate(395.53,15.0999)">
+   <g transform="matrix(0,1,-1,0,0,0)">
+    <g id="schematic" >
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="7.55002" x2="8.63003"  y1="3.096" y2="0.216"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="8.63003" x2="10.43"  y1="0.216" y2="5.976"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="10.43" x2="12.23"  y1="5.976" y2="0.216"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="12.23" x2="14.03"  y1="0.216" y2="5.976"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="14.03" x2="15.8301"  y1="5.976" y2="0.216"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="15.8301" x2="17.6301"  y1="0.216" y2="5.976"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="17.6301" x2="19.4301"  y1="5.976" y2="0.216"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="19.4301" x2="21.2301"  y1="0.216" y2="5.976"/>
+     <line class="other" stroke="#000000" stroke-linecap="round" stroke-width="0.432002" x1="21.2301" x2="21.9501"  y1="5.976" y2="3.096"/>
+     <line class="pin" connectorname="2" id="connector1pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="29.1502" x2="21.9501"  y1="3.096" y2="3.096"/>
+     <g class="terminal" fill="none" height="0.000283465" id="connector1terminal" stroke="none" stroke-width="0" width="0.000283466" x="29.1502"  y="3.096"/>
+     <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="25.5501"  y="2.046">2</text>
+     <line class="pin" connectorname="1" id="connector0pin" stroke="#787878" stroke-linecap="round" stroke-width="0.700001" x1="0.350001" x2="7.55002"  y1="3.096" y2="3.096"/>
+     <g class="terminal" fill="none" height="0.000283465" id="connector0terminal" stroke="none" stroke-width="0" width="0.000283466" x="0.350001"  y="3.096"/>
+     <text class="text" fill="#8c8c8c" font-family="'Droid Sans'" font-size="2.50001" stroke="none" stroke-width="0" text-anchor="middle" x="3.95001"  y="2.046">1</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g partID="80120">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="334.833" x2="327.633" y1="51.45" y2="51.45"/>
+ </g>
+ <g partID="80210">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="334.833" x2="327.633" y1="73.05" y2="73.05"/>
+ </g>
+ <g partID="98250">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="126.033" x2="125.767" y1="94.65" y2="87.7167"/>
+ </g>
+ <circle cx="125.767" cy="87.7167" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="99210">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="125.767" x2="104.433" y1="87.7167" y2="87.4501"/>
+ </g>
+ <circle cx="125.767" cy="87.7167" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="98340">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="126.033" x2="104.433" y1="130.65" y2="130.65"/>
+ </g>
+ <g partID="98440">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="126.033" x2="126.3" y1="166.65" y2="174.117"/>
+ </g>
+ <circle cx="126.3" cy="174.117" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="99280">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="126.3" x2="104.433" y1="174.117" y2="173.85"/>
+ </g>
+ <circle cx="126.3" cy="174.117" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="98510">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="241.233" x2="162.033" y1="109.05" y2="109.05"/>
+ </g>
+ <circle cx="162.033" cy="109.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="98860">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="162.033" x2="162.033" y1="109.05" y2="166.65"/>
+ </g>
+ <circle cx="162.033" cy="109.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="162.033" cy="166.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="99140">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="162.033" x2="154.834" y1="166.65" y2="166.65"/>
+ </g>
+ <circle cx="162.033" cy="166.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="98580">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="241.233" x2="154.834" y1="94.65" y2="94.65"/>
+ </g>
+ <g partID="98650">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="241.233" x2="154.833" y1="101.85" y2="101.85"/>
+ </g>
+ <circle cx="154.833" cy="101.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="126190">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="154.833" x2="154.834" y1="101.85" y2="130.65"/>
+ </g>
+ <circle cx="154.833" cy="101.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="99440">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="111.9" x2="111.633" y1="145.317" y2="159.45"/>
+ </g>
+ <circle cx="111.9" cy="145.317" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="111.633" cy="159.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="99650">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="111.633" x2="90.0335" y1="159.45" y2="159.45"/>
+ </g>
+ <circle cx="111.633" cy="159.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="99720">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="111.9" x2="111.9" y1="145.317" y2="116.517"/>
+ </g>
+ <circle cx="111.9" cy="145.317" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="111.9" cy="116.517" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="99830">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="111.9" x2="90.0335" y1="116.517" y2="116.25"/>
+ </g>
+ <circle cx="111.9" cy="116.517" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <g partID="99940">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="111.9" x2="111.9" y1="116.517" y2="73.3167"/>
+ </g>
+ <circle cx="111.9" cy="116.517" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="111.9" cy="73.3167" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="100090">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="111.9" x2="90.0335" y1="73.3167" y2="73.05"/>
+ </g>
+ <circle cx="111.9" cy="73.3167" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="116860">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="27.0133" x2="61.2335" y1="116.25" y2="116.517"/>
+ </g>
+ <circle cx="61.2335" cy="116.517" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="117070">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="61.2335" x2="90.0335" y1="102.117" y2="101.85"/>
+ </g>
+ <circle cx="61.2335" cy="102.117" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="117140">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="61.2335" x2="61.2335" y1="116.517" y2="102.117"/>
+ </g>
+ <circle cx="61.2335" cy="116.517" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="61.2335" cy="102.117" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="117280">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="61.2335" x2="61.2335" y1="145.317" y2="123.45"/>
+ </g>
+ <circle cx="61.2335" cy="145.317" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="61.2335" cy="123.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="117210">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="61.2335" x2="27.0133" y1="123.45" y2="123.45"/>
+ </g>
+ <circle cx="61.2335" cy="123.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="116930">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="90.0335" x2="61.2335" y1="145.05" y2="145.317"/>
+ </g>
+ <circle cx="61.2335" cy="145.317" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="117420">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="46.8335" x2="46.8335" y1="188.517" y2="130.917"/>
+ </g>
+ <circle cx="46.8335" cy="188.517" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="46.8335" cy="130.917" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="117350">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="46.8335" x2="27.0133" y1="130.917" y2="130.65"/>
+ </g>
+ <circle cx="46.8335" cy="130.917" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="117000">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="90.0335" x2="46.8335" y1="188.25" y2="188.517"/>
+ </g>
+ <circle cx="46.8335" cy="188.517" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="119150">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="147.633" x2="241.233" y1="65.85" y2="65.85"/>
+ </g>
+ <circle cx="147.633" cy="65.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="118970">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="147.633" x2="147.633" y1="37.05" y2="65.85"/>
+ </g>
+ <circle cx="147.633" cy="65.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="119040">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="147.633" x2="75.6335" y1="37.05" y2="37.05"/>
+ </g>
+ <circle cx="147.633" cy="37.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="119280">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="183.633" x2="183.9" y1="44.25" y2="80.25"/>
+ </g>
+ <circle cx="183.9" cy="80.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="119350">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="183.9" x2="241.233" y1="80.25" y2="80.25"/>
+ </g>
+ <circle cx="183.9" cy="80.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="119420">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="183.633" x2="75.6335" y1="44.25" y2="44.25"/>
+ </g>
+ <circle cx="183.633" cy="44.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="162590">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="363.634" y1="51.45" y2="51.45"/>
+ </g>
+ <circle cx="378.033" cy="51.45" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <g partID="128930">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="442.833" x2="378.033" y1="51.45" y2="51.45"/>
+ </g>
+ <circle cx="378.033" cy="51.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="129000">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="442.833" x2="392.433" y1="58.65" y2="58.65"/>
+ </g>
+ <circle cx="392.433" cy="58.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="162530">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="392.433" x2="363.633" y1="58.65" y2="58.65"/>
+ </g>
+ <circle cx="392.433" cy="58.65" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="363.633" cy="58.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="129790">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="363.633" x2="363.634" y1="58.65" y2="73.05"/>
+ </g>
+ <circle cx="363.633" cy="58.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="130160">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="442.833" x2="327.633" y1="109.05" y2="109.05"/>
+ </g>
+ <g partID="137130">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="327.633" x2="378.033" y1="80.25" y2="80.25"/>
+ </g>
+ <circle cx="378.033" cy="80.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="137360">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="378.033" y1="123.45" y2="195.45"/>
+ </g>
+ <circle cx="378.033" cy="123.45" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="378.033" cy="195.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="137590">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="378.033" y1="80.25" y2="123.45"/>
+ </g>
+ <circle cx="378.033" cy="80.25" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="378.033" cy="123.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="143840">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="320.433" y1="260.25" y2="260.25"/>
+ </g>
+ <circle cx="378.033" cy="260.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="144520">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="378.033" y1="217.05" y2="260.25"/>
+ </g>
+ <circle cx="378.033" cy="217.05" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="378.033" cy="260.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="147440">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="378.033" y1="195.45" y2="217.05"/>
+ </g>
+ <circle cx="378.033" cy="195.45" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="378.033" cy="217.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="138040">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="442.833" y1="123.45" y2="123.45"/>
+ </g>
+ <circle cx="378.033" cy="123.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="138310">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="378.033" y1="80.25" y2="65.85"/>
+ </g>
+ <circle cx="378.033" cy="80.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="378.033" cy="65.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="138620">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="442.833" y1="65.85" y2="65.85"/>
+ </g>
+ <circle cx="378.033" cy="65.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="141360">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="111.9" x2="176.433" y1="145.317" y2="145.05"/>
+ </g>
+ <circle cx="111.9" cy="145.317" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="176.433" cy="145.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="141590">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="176.433" x2="241.233" y1="130.65" y2="130.65"/>
+ </g>
+ <circle cx="176.433" cy="130.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="141820">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="176.433" x2="176.433" y1="145.05" y2="130.65"/>
+ </g>
+ <circle cx="176.433" cy="145.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="176.433" cy="130.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="143210">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="219.633" y1="166.65" y2="181.05"/>
+ </g>
+ <circle cx="219.633" cy="166.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="219.633" cy="181.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="155140">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="219.633" y1="238.65" y2="260.25"/>
+ </g>
+ <circle cx="219.633" cy="238.65" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="219.633" cy="260.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="148180">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="219.633" y1="181.05" y2="195.45"/>
+ </g>
+ <circle cx="219.633" cy="181.05" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="219.633" cy="195.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="147700">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="219.633" y1="195.45" y2="217.05"/>
+ </g>
+ <circle cx="219.633" cy="195.45" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="219.633" cy="217.05" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <g partID="144740">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="219.633" y1="217.05" y2="238.65"/>
+ </g>
+ <circle cx="219.633" cy="217.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="219.633" cy="238.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="144270">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="298.833" y1="260.25" y2="260.25"/>
+ </g>
+ <circle cx="219.633" cy="260.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="143490">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="442.833" x2="327.633" y1="116.25" y2="116.25"/>
+ </g>
+ <g partID="144850">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="298.833" y1="217.05" y2="217.05"/>
+ </g>
+ <circle cx="219.633" cy="217.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="144960">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="320.433" y1="217.05" y2="217.05"/>
+ </g>
+ <circle cx="378.033" cy="217.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="147760">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="320.433" y1="195.45" y2="195.45"/>
+ </g>
+ <circle cx="378.033" cy="195.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="148070">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="298.833" y1="195.45" y2="195.45"/>
+ </g>
+ <circle cx="219.633" cy="195.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="148280">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="356.433" y1="181.05" y2="181.05"/>
+ </g>
+ <circle cx="219.633" cy="181.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="356.433" cy="181.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="148430">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="356.433" x2="442.833" y1="101.85" y2="101.85"/>
+ </g>
+ <circle cx="356.433" cy="101.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="148580">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="356.433" x2="356.433" y1="181.05" y2="101.85"/>
+ </g>
+ <circle cx="356.433" cy="181.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="356.433" cy="101.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="154120">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="414.033" y1="159.45" y2="166.65"/>
+ </g>
+ <circle cx="414.033" cy="159.45" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="414.033" cy="166.65" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <g partID="153940">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="414.033" y1="166.65" y2="173.85"/>
+ </g>
+ <circle cx="414.033" cy="166.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="414.033" cy="173.85" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <g partID="153570">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="442.833" y1="181.05" y2="181.05"/>
+ </g>
+ <circle cx="414.033" cy="181.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="153380">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="414.033" y1="1.05" y2="159.45"/>
+ </g>
+ <circle cx="414.033" cy="1.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="414.033" cy="159.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="153760">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="414.033" y1="173.85" y2="181.05"/>
+ </g>
+ <circle cx="414.033" cy="173.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="414.033" cy="181.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="154300">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="442.833" y1="159.45" y2="159.45"/>
+ </g>
+ <circle cx="414.033" cy="159.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="154530">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="442.833" y1="166.65" y2="166.65"/>
+ </g>
+ <circle cx="414.033" cy="166.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="154800">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="442.833" y1="173.85" y2="173.85"/>
+ </g>
+ <circle cx="414.033" cy="173.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="156030">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="414.033" y1="217.05" y2="209.85"/>
+ </g>
+ <circle cx="414.033" cy="217.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="414.033" cy="209.85" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <g partID="156210">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="414.033" y1="224.25" y2="217.05"/>
+ </g>
+ <circle cx="414.033" cy="224.25" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="414.033" cy="217.05" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <g partID="155850">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="414.033" y1="209.85" y2="202.65"/>
+ </g>
+ <circle cx="414.033" cy="209.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="414.033" cy="202.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="155660">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="414.033" y1="238.65" y2="224.25"/>
+ </g>
+ <circle cx="414.033" cy="238.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="414.033" cy="224.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="155470">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="442.833" y1="202.65" y2="202.65"/>
+ </g>
+ <circle cx="414.033" cy="202.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="155280">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="414.033" y1="238.65" y2="238.65"/>
+ </g>
+ <circle cx="219.633" cy="238.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="414.033" cy="238.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="156390">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="442.833" y1="209.85" y2="209.85"/>
+ </g>
+ <circle cx="414.033" cy="209.85" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="156620">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="442.833" y1="217.05" y2="217.05"/>
+ </g>
+ <circle cx="414.033" cy="217.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="156890">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="442.833" y1="224.25" y2="224.25"/>
+ </g>
+ <circle cx="414.033" cy="224.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="157440">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="241.233" y1="166.65" y2="166.65"/>
+ </g>
+ <circle cx="219.633" cy="166.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="159970">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="176.434" x2="219.633" y1="37.05" y2="37.05"/>
+ </g>
+ <circle cx="219.633" cy="37.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="160040">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="241.233" y1="37.05" y2="37.05"/>
+ </g>
+ <circle cx="219.633" cy="37.05" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <g partID="160210">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="212.434" y1="44.25" y2="44.25"/>
+ </g>
+ <circle cx="219.633" cy="44.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="160100">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="219.633" y1="37.05" y2="44.25"/>
+ </g>
+ <circle cx="219.633" cy="37.05" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="219.633" cy="44.25" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="161190">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="392.433" x2="414.033" y1="1.05" y2="1.05"/>
+ </g>
+ <circle cx="392.433" cy="1.05" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="414.033" cy="1.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="160770">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="414.033" x2="442.833" y1="1.05" y2="1.05"/>
+ </g>
+ <circle cx="414.033" cy="1.05" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="442.833" cy="1.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="161490">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="392.433" y1="1.05" y2="1.05"/>
+ </g>
+ <circle cx="378.033" cy="1.05" fill="black" r="1.44" stroke="none" stroke-width="0"/>
+ <circle cx="392.433" cy="1.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="160620">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="378.033" y1="1.05" y2="1.05"/>
+ </g>
+ <circle cx="219.633" cy="1.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="378.033" cy="1.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="160470">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="442.833" x2="442.833" y1="1.05" y2="44.25"/>
+ </g>
+ <circle cx="442.833" cy="1.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="160320">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="219.633" x2="219.633" y1="37.05" y2="1.05"/>
+ </g>
+ <circle cx="219.633" cy="37.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <circle cx="219.633" cy="1.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="161790">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="392.433" x2="392.433" y1="1.05" y2="15.45"/>
+ </g>
+ <circle cx="392.433" cy="1.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="162140">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="378.033" y1="1.05" y2="15.45"/>
+ </g>
+ <circle cx="378.033" cy="1.05" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="162650">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="378.033" x2="378.033" y1="51.45" y2="44.2502"/>
+ </g>
+ <circle cx="378.033" cy="51.45" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g partID="162760">
+  <line stroke="#404040" stroke-linecap="round" stroke-width="0.699998" x1="392.433" x2="392.433" y1="58.65" y2="44.2502"/>
+ </g>
+ <circle cx="392.433" cy="58.65" fill="black" r="0.72" stroke="none" stroke-width="0"/>
+ <g id="partLabel" partID="64690">
+  <g transform="translate(67.9836,127.367)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">Q1 - BoxFan</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="64720">
+  <g transform="translate(53.5836,83.9003)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">Q2 - MainFanPwm</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="64750">
+  <g transform="translate(69.1836,170.167)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">Q3 - Buzzer </text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="78370">
+  <g transform="translate(327.993,23.89)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">A1</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="80090">
+  <g transform="translate(344.25,36.6205)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">R4</text>
+    <text x="0" y="10.000">47&#x3a9;</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="80190">
+  <g transform="translate(344.25,58.7539)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">R5</text>
+    <text x="0" y="10.000">47&#x3a9;</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="81590">
+  <g transform="translate(306.979,273.766)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">V1</text>
+    <text x="0" y="10.000">5V</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="98220">
+  <g transform="translate(137.583,77.1539)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">R1</text>
+    <text x="0" y="10.000">1k&#x3a9;</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="98320">
+  <g transform="translate(137.583,113.154)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">R2</text>
+    <text x="0" y="10.000">1k&#x3a9;</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="98410">
+  <g transform="translate(137.05,151.821)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">R3</text>
+    <text x="0" y="10.000">1k&#x3a9;</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="116830">
+  <g transform="translate(0,96.8167)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">Fans and Buzzer (GND)</text>
+    <text x="0" y="10.000">CTB0158-3</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="117490">
+  <g transform="translate(57.9535,20.95)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">Input MainFanTacho + DS18B20</text>
+    <text x="0" y="10.000">CTB0158-2</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="118370">
+  <g transform="translate(157.583,21.1539)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">R6</text>
+    <text x="0" y="10.000">10k&#x3a9;</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="118720">
+  <g transform="translate(192.517,47.2872)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">R7</text>
+    <text x="0" y="10.000">4.7k&#x3a9;</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="120800">
+  <g transform="translate(299.127,219.233)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">C1</text>
+    <text x="0" y="10.000">35V</text>
+    <text x="0" y="15.000">100 nF</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="120850">
+  <g transform="translate(298.394,194.767)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">C2</text>
+    <text x="0" y="10.000">20V</text>
+    <text x="0" y="15.000">47&#xb5;F</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="128900">
+  <g transform="translate(459.733,28.55)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">I2C</text>
+    <text x="0" y="10.000">CTB0158-4</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="130130">
+  <g transform="translate(459.733,86.15)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">UART ESP 1 Display</text>
+    <text x="0" y="10.000">CTB0158-4</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="153350">
+  <g transform="translate(459.733,143.75)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">3,3 V</text>
+    <text x="0" y="10.000">CTB0158-4</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="155110">
+  <g transform="translate(459.733,186.95)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">GND</text>
+    <text x="0" y="10.000">CTB0158-4</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="158740">
+  <g transform="translate(359.184,15.1538)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">R8</text>
+    <text x="0" y="10.000">4.7k&#x3a9;</text>
+   </g>
+  </g>
+ </g>
+ <g id="partLabel" partID="158770">
+  <g transform="translate(397.184,14.7538)">
+   <g fill="#000000" fill-opacity="1" font-family="'DroidSans'" font-size="5.000" font-style="normal" font-weight="normal" id="schematicLabel" stroke="none">
+    <text x="0" y="5.000">R9</text>
+    <text x="0" y="10.000">4.7k&#x3a9;</text>
+   </g>
+  </g>
+ </g>
+</svg>
