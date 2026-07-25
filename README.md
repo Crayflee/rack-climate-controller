@@ -32,23 +32,20 @@ The climate controller remains fully functional without the display. The display
 
 ```mermaid
 flowchart LR
-    ESP1[ESP1 / RackCoolerDisplay\n2.8in TFT Touch HMI] <-->|UART JSON Lines| ESP2[ESP2 / RackCooler\nClimate Controller]
+    ESP1["ESP1 / RackCoolerDisplay<br/>2.8 in TFT Touch HMI"] <-->|"UART JSON Lines"| ESP2["ESP2 / RackCooler<br/>Climate Controller"]
 
-    ESP2 --> FAN[3x Arctic P14 Pro PST\nMain Fan Cluster]
-    ESP2 --> BOXFAN[Control Box Fan]
-    ESP2 --> BUZZER[Active Buzzer]
-    ESP2 --> DS18B20[DS18B20\nBox Temperature]
+    ESP2 --> FAN["3x Arctic P14 Pro PST<br/>Main Fan Cluster"]
+    ESP2 --> BOXFAN["Control Box Fan"]
+    ESP2 --> BUZZER["Active Buzzer"]
+    ESP2 --> DS18B20["DS18B20<br/>Box Temperature"]
 
-    ESP2 -->|I2C 50 kHz| PCA[PCA/TCA9548A\nI2C Multiplexer]
-    PCA --> S1[SHT31 Rack Top]
-    PCA --> S2[SHT31 Rack Mid]
-    PCA --> S3[SHT31 Rack Bottom]
-    PCA --> S4[SHT31 Top Space]
-    PCA --> S5[SHT31 Room]
+    ESP2 -->|"I2C 50 kHz"| PCA["PCA/TCA9548A<br/>I2C Multiplexer"]
+    PCA --> S1["SHT31 Rack Top"]
+    PCA --> S2["SHT31 Rack Mid"]
+    PCA --> S3["SHT31 Rack Bottom"]
+    PCA --> S4["SHT31 Top Space"]
+    PCA --> S5["SHT31 Room"]
 ```
-
----
-
 ## Repository Structure
 
 ```text
@@ -56,7 +53,6 @@ rack-climate-controller/
 ├── README.md
 ├── LICENSE
 ├── THIRD_PARTY_NOTICES.md
-├── TODO.md
 ├── docs/
 │   ├── system-architecture.md
 │   ├── hardware/
